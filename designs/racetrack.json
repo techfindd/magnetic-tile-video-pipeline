@@ -1,0 +1,697 @@
+{
+  "name": "racetrack",
+  "unit": "tile edge = 1",
+  "axes": "x right, y back (front=-y), z up",
+  "pieces": [
+    {
+      "id": "p01",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        -1,
+        2,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p02",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        0,
+        2,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p03",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        1,
+        2,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p04",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        -1,
+        1,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p05",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        0,
+        1,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p06",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        1,
+        1,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p07",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        -1,
+        0,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p08",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p09",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        1,
+        0,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        -1,
+        -1,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        0,
+        -1,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p12",
+      "type": "square",
+      "color": "#d6d3cd",
+      "position": [
+        1,
+        -1,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p13",
+      "type": "equilateral",
+      "color": "#16a34a",
+      "position": [
+        -0.5,
+        2,
+        0.288675
+      ],
+      "step": 2,
+      "name": "ramp brace",
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "p14",
+      "type": "equilateral",
+      "color": "#16a34a",
+      "position": [
+        0.5,
+        2,
+        0.288675
+      ],
+      "step": 2,
+      "name": "ramp brace",
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "p15",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        -1,
+        1.75,
+        0.433013
+      ],
+      "step": 2,
+      "name": "ramp",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p16",
+      "type": "square",
+      "color": "#facc15",
+      "position": [
+        0,
+        1.75,
+        0.433013
+      ],
+      "step": 2,
+      "name": "ramp",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p17",
+      "type": "square",
+      "color": "#2563eb",
+      "position": [
+        1,
+        1.75,
+        0.433013
+      ],
+      "step": 2,
+      "name": "ramp",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p18",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        -1,
+        2.5,
+        0.866025
+      ],
+      "step": 3,
+      "name": "start deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p19",
+      "type": "square",
+      "color": "#facc15",
+      "position": [
+        0,
+        2.5,
+        0.866025
+      ],
+      "step": 3,
+      "name": "start deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p20",
+      "type": "square",
+      "color": "#2563eb",
+      "position": [
+        1,
+        2.5,
+        0.866025
+      ],
+      "step": 3,
+      "name": "start deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p21",
+      "type": "square",
+      "color": "#7c3aed",
+      "position": [
+        -1.5,
+        0,
+        0.5
+      ],
+      "step": 4,
+      "name": "tunnel wall",
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "p22",
+      "type": "square",
+      "color": "#7c3aed",
+      "position": [
+        1.5,
+        0,
+        0.5
+      ],
+      "step": 4,
+      "name": "tunnel wall",
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "p23",
+      "type": "square",
+      "color": "#a855f7",
+      "position": [
+        -1,
+        0,
+        1
+      ],
+      "step": 5,
+      "name": "tunnel roof",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p24",
+      "type": "square",
+      "color": "#a855f7",
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "step": 5,
+      "name": "tunnel roof",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p25",
+      "type": "square",
+      "color": "#a855f7",
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "step": 5,
+      "name": "tunnel roof",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p26",
+      "type": "long_isosceles",
+      "color": "#e63329",
+      "position": [
+        -1.25,
+        -0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "hanging gate",
+      "quaternion": [
+        -0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ]
+    },
+    {
+      "id": "p27",
+      "type": "long_isosceles",
+      "color": "#e63329",
+      "position": [
+        -0.75,
+        -0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "hanging gate",
+      "quaternion": [
+        -0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ]
+    },
+    {
+      "id": "p28",
+      "type": "long_isosceles",
+      "color": "#facc15",
+      "position": [
+        -0.25,
+        -0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "hanging gate",
+      "quaternion": [
+        -0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ]
+    },
+    {
+      "id": "p29",
+      "type": "long_isosceles",
+      "color": "#facc15",
+      "position": [
+        0.25,
+        -0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "hanging gate",
+      "quaternion": [
+        -0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ]
+    },
+    {
+      "id": "p30",
+      "type": "long_isosceles",
+      "color": "#2563eb",
+      "position": [
+        0.75,
+        -0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "hanging gate",
+      "quaternion": [
+        -0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ]
+    },
+    {
+      "id": "p31",
+      "type": "long_isosceles",
+      "color": "#2563eb",
+      "position": [
+        1.25,
+        -0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "hanging gate",
+      "quaternion": [
+        -0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ]
+    },
+    {
+      "id": "p32",
+      "type": "square",
+      "color": "#111827",
+      "position": [
+        -1.5,
+        -1,
+        0.5
+      ],
+      "step": 7,
+      "name": "finish wall",
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "p33",
+      "type": "square",
+      "color": "#111827",
+      "position": [
+        1.5,
+        -1,
+        0.5
+      ],
+      "step": 7,
+      "name": "finish wall",
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "p34",
+      "type": "square",
+      "color": "#111827",
+      "position": [
+        -1,
+        -1,
+        1
+      ],
+      "step": 7,
+      "name": "finish roof",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p35",
+      "type": "square",
+      "color": "#f8fafc",
+      "position": [
+        0,
+        -1,
+        1
+      ],
+      "step": 7,
+      "name": "finish roof",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p36",
+      "type": "square",
+      "color": "#111827",
+      "position": [
+        1,
+        -1,
+        1
+      ],
+      "step": 7,
+      "name": "finish roof",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "cars": [
+    {
+      "lane": 1,
+      "position": [
+        -1,
+        2.5,
+        0.8660254037844386
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#e63329"
+    },
+    {
+      "lane": 2,
+      "position": [
+        0,
+        2.5,
+        0.8660254037844386
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#facc15"
+    },
+    {
+      "lane": 3,
+      "position": [
+        1,
+        2.5,
+        0.8660254037844386
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#2563eb"
+    }
+  ],
+  "cars_note": "3 toy cars on start deck, not tiles, no structural load; race down ramp, through tunnel gates, to finish"
+}

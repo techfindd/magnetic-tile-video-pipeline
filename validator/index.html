@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tile Validator Preview</title>
+<style>
+  body { margin:0; font-family:system-ui,sans-serif; background:#f5efe4; }
+  #ui { position:fixed; top:12px; left:12px; background:rgba(255,255,255,.85);
+        padding:10px 14px; border-radius:10px; }
+  canvas { display:block; }
+</style>
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js",
+"three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div id="ui"><b id="title">loading…</b><br>
+<label>Step ≤ <span id="stepVal"></span></label>
+<input id="step" type="range" min="1" max="7" value="7">
+<div>drag to orbit · scroll to zoom</div></div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const VERTS = {
+  square: [[-.5,-.5],[.5,-.5],[.5,.5],[-.5,.5]],
+  equilateral: [[-.5,-Math.sqrt(3)/6],[.5,-Math.sqrt(3)/6],[0,Math.sqrt(3)/3]],
+  right_isosceles: [[0,0],[1,0],[0,1]],
+  long_isosceles: [[-.25,-.5],[.25,-.5],[0,.5]],
+};
+const file = new URLSearchParams(location.search).get('file') || 'snowman.json';
+const data = await (await fetch(file)).json();
+document.getElementById('title').textContent =
+  `${data.name} · ${data.pieces.length} pieces`;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#f5efe4');
+const camera = new THREE.PerspectiveCamera(45, innerWidth/innerHeight, .1, 100);
+camera.position.set(5, -7, 5);
+const renderer = new THREE.WebGLRenderer({antialias:true});
+renderer.setSize(innerWidth, innerHeight);
+document.body.appendChild(renderer.domElement);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 0, 2);
+scene.add(new THREE.AmbientLight(0xffffff, .9));
+const sun = new THREE.DirectionalLight(0xffffff, 1.6);
+sun.position.set(4, -3, 8); scene.add(sun);
+const ground = new THREE.Mesh(new THREE.CircleGeometry(3.2, 48),
+  new THREE.MeshStandardMaterial({color:'#e8dcc4'}));
+scene.add(ground); // z=0 plane (XY), matches data axes
+
+const meshes = [];
+for (const p of data.pieces) {
+  const shape = new THREE.Shape(VERTS[p.type].map(v => new THREE.Vector2(...v)));
+  const geo = new THREE.ExtrudeGeometry(shape, {depth:.04, bevelEnabled:false});
+  geo.translate(0, 0, -.02);
+  const mat = new THREE.MeshPhysicalMaterial({color:p.color, transparent:true,
+    opacity:.55, roughness:.25, side:THREE.DoubleSide});
+  const mesh = new THREE.Mesh(geo, mat);
+  const frame = new THREE.LineSegments(new THREE.EdgesGeometry(geo),
+    new THREE.LineBasicMaterial({color:p.color}));
+  mesh.add(frame);
+  mesh.position.set(...p.position);
+  if (p.quaternion) mesh.quaternion.set(...p.quaternion);
+  else if (p.rotation) mesh.rotation.set(...p.rotation.map(d => d*Math.PI/180), 'XYZ');
+  mesh.userData.step = p.step;
+  scene.add(mesh); meshes.push(mesh);
+}
+const slider = document.getElementById('step');
+const maxStep = Math.max(...data.pieces.map(p => p.step));
+slider.max = maxStep; slider.value = maxStep;
+function applyStep() {
+  document.getElementById('stepVal').textContent = slider.value;
+  for (const m of meshes) m.visible = m.userData.step <= +slider.value;
+}
+slider.addEventListener('input', applyStep); applyStep();
+addEventListener('resize', () => {
+  camera.aspect = innerWidth/innerHeight; camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>

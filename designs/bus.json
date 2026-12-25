@@ -1,0 +1,751 @@
+{
+  "name": "bus",
+  "unit": "tile edge = 1",
+  "axes": "x length (front=+x), y width, z up; deck z=0.5",
+  "pieces": [
+    {
+      "id": "p01",
+      "type": "car_base",
+      "color": "#ec4899",
+      "position": [
+        1,
+        0,
+        0.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 1,
+      "name": "car base 2x1"
+    },
+    {
+      "id": "p02",
+      "type": "car_base",
+      "color": "#ec4899",
+      "position": [
+        -1,
+        0,
+        0.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 1,
+      "name": "car base 2x1"
+    },
+    {
+      "id": "p03",
+      "type": "square",
+      "color": "#ec4899",
+      "position": [
+        1.5,
+        -0.5,
+        1.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 2,
+      "name": "lower door-side front"
+    },
+    {
+      "id": "p04",
+      "type": "window",
+      "color": "#14b8a6",
+      "position": [
+        -0.5,
+        -0.5,
+        1.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 2,
+      "name": "lower door-side teal window"
+    },
+    {
+      "id": "p05",
+      "type": "square",
+      "color": "#ec4899",
+      "position": [
+        -1.5,
+        -0.5,
+        1.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 2,
+      "name": "lower door-side rear"
+    },
+    {
+      "id": "p06",
+      "type": "square",
+      "color": "#ec4899",
+      "position": [
+        1.5,
+        0.5,
+        1.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 2,
+      "name": "lower side front"
+    },
+    {
+      "id": "p07",
+      "type": "window",
+      "color": "#facc15",
+      "position": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 2,
+      "name": "lower side yellow window"
+    },
+    {
+      "id": "p08",
+      "type": "square",
+      "color": "#ec4899",
+      "position": [
+        -0.5,
+        0.5,
+        1.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 2,
+      "name": "lower side pink"
+    },
+    {
+      "id": "p09",
+      "type": "window",
+      "color": "#14b8a6",
+      "position": [
+        -1.5,
+        0.5,
+        1.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 2,
+      "name": "lower side rear teal window"
+    },
+    {
+      "id": "p10",
+      "type": "square",
+      "color": "#ec4899",
+      "position": [
+        2,
+        0,
+        1.0
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "step": 2,
+      "name": "lower front"
+    },
+    {
+      "id": "p11",
+      "type": "square",
+      "color": "#ec4899",
+      "position": [
+        -2,
+        0,
+        1.0
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "step": 2,
+      "name": "lower rear"
+    },
+    {
+      "id": "p12",
+      "type": "square",
+      "color": "#ec4899",
+      "position": [
+        1.5,
+        0,
+        1.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 3,
+      "name": "mid floor"
+    },
+    {
+      "id": "p13",
+      "type": "square",
+      "color": "#ec4899",
+      "position": [
+        0.5,
+        0,
+        1.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 3,
+      "name": "mid floor"
+    },
+    {
+      "id": "p14",
+      "type": "square",
+      "color": "#ec4899",
+      "position": [
+        -0.5,
+        0,
+        1.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 3,
+      "name": "mid floor"
+    },
+    {
+      "id": "p15",
+      "type": "square",
+      "color": "#ec4899",
+      "position": [
+        -1.5,
+        0,
+        1.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 3,
+      "name": "mid floor"
+    },
+    {
+      "id": "p16",
+      "type": "square",
+      "color": "#14b8a6",
+      "position": [
+        0.5,
+        -0.5,
+        2.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 4,
+      "name": "upper door-side teal"
+    },
+    {
+      "id": "p17",
+      "type": "window",
+      "color": "#22c55e",
+      "position": [
+        -0.5,
+        -0.5,
+        2.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 4,
+      "name": "upper door-side green window"
+    },
+    {
+      "id": "p18",
+      "type": "square",
+      "color": "#a855f7",
+      "position": [
+        -1.5,
+        -0.5,
+        2.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 4,
+      "name": "upper door-side purple"
+    },
+    {
+      "id": "p19",
+      "type": "window",
+      "color": "#facc15",
+      "position": [
+        0.5,
+        0.5,
+        2.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 4,
+      "name": "upper side yellow window"
+    },
+    {
+      "id": "p20",
+      "type": "square",
+      "color": "#14b8a6",
+      "position": [
+        -0.5,
+        0.5,
+        2.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 4,
+      "name": "upper side teal"
+    },
+    {
+      "id": "p21",
+      "type": "window",
+      "color": "#a855f7",
+      "position": [
+        -1.5,
+        0.5,
+        2.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 4,
+      "name": "upper side rear purple window"
+    },
+    {
+      "id": "p22",
+      "type": "window",
+      "color": "#ef4444",
+      "position": [
+        -2,
+        0,
+        2.0
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "step": 4,
+      "name": "upper rear red window"
+    },
+    {
+      "id": "p23",
+      "type": "right_isosceles",
+      "color": "#3b82f6",
+      "position": [
+        1,
+        -0.5,
+        1.5
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 5,
+      "name": "windshield side triangle"
+    },
+    {
+      "id": "p24",
+      "type": "right_isosceles",
+      "color": "#3b82f6",
+      "position": [
+        1,
+        0.5,
+        1.5
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 5,
+      "name": "windshield side triangle"
+    },
+    {
+      "id": "p25",
+      "type": "square",
+      "color": "#3b82f6",
+      "position": [
+        1.353553,
+        0,
+        2.146447
+      ],
+      "quaternion": [
+        0.270598,
+        0.270598,
+        0.653281,
+        0.653281
+      ],
+      "step": 5,
+      "name": "windshield square slope"
+    },
+    {
+      "id": "p26",
+      "type": "square",
+      "color": "#14b8a6",
+      "position": [
+        1,
+        0,
+        2.0
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "step": 5,
+      "name": "cab partition (upper)"
+    },
+    {
+      "id": "p27",
+      "type": "square",
+      "color": "#3b82f6",
+      "position": [
+        0.5,
+        0,
+        2.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 5,
+      "name": "roof"
+    },
+    {
+      "id": "p28",
+      "type": "square",
+      "color": "#3b82f6",
+      "position": [
+        -0.5,
+        0,
+        2.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 5,
+      "name": "roof"
+    },
+    {
+      "id": "p29",
+      "type": "square",
+      "color": "#3b82f6",
+      "position": [
+        -1.5,
+        0,
+        2.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 5,
+      "name": "roof"
+    },
+    {
+      "id": "p30",
+      "type": "square",
+      "color": "#a855f7",
+      "position": [
+        0,
+        0,
+        1.0
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "lower partition"
+    },
+    {
+      "id": "p31",
+      "type": "square",
+      "color": "#a855f7",
+      "position": [
+        0,
+        0,
+        2.0
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "upper partition"
+    },
+    {
+      "id": "p32",
+      "type": "square",
+      "color": "#ef4444",
+      "position": [
+        -1,
+        0,
+        1.0
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "lower seat back"
+    },
+    {
+      "id": "p33",
+      "type": "square",
+      "color": "#ef4444",
+      "position": [
+        -1,
+        0,
+        2.0
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "upper seat back"
+    },
+    {
+      "id": "p34",
+      "type": "square",
+      "color": "#14b8a6",
+      "position": [
+        1,
+        0,
+        1.0
+      ],
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "step": 6,
+      "name": "cab partition (lower)"
+    },
+    {
+      "id": "p35",
+      "type": "rectangle",
+      "color": "#facc15",
+      "position": [
+        0,
+        -0.75,
+        1.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.707107,
+        0.0
+      ],
+      "step": 7,
+      "name": "door (open)"
+    },
+    {
+      "id": "p36",
+      "type": "rectangle",
+      "color": "#facc15",
+      "position": [
+        1,
+        -0.75,
+        1.0
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.707107,
+        0.0
+      ],
+      "step": 7,
+      "name": "door (open)"
+    },
+    {
+      "id": "p37",
+      "type": "square",
+      "color": "#facc15",
+      "position": [
+        0.5,
+        -1.0,
+        0.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 7,
+      "name": "stair landing platform (supported)"
+    },
+    {
+      "id": "p38",
+      "type": "rectangle",
+      "color": "#facc15",
+      "position": [
+        0.5,
+        -1.5,
+        0.25
+      ],
+      "quaternion": [
+        0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "step": 7,
+      "name": "stair riser to ground"
+    },
+    {
+      "id": "p39",
+      "type": "rectangle",
+      "color": "#facc15",
+      "position": [
+        0.5,
+        -1.75,
+        0.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 7,
+      "name": "ground step"
+    },
+    {
+      "id": "p40",
+      "type": "rectangle",
+      "color": "#14b8a6",
+      "position": [
+        0.5,
+        0.25,
+        0.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 7,
+      "name": "interior bench base"
+    },
+    {
+      "id": "p41",
+      "type": "rectangle",
+      "color": "#14b8a6",
+      "position": [
+        -0.5,
+        0.25,
+        0.5
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "step": 7,
+      "name": "interior bench base"
+    }
+  ],
+  "assumptions": {
+    "window": "square outline, edge geometry = square",
+    "rectangle": "1 x 0.5 half-square",
+    "car_base": "2 x 1 wheeled rectangular chassis, deck at z=0.5, wheels below to ground; two joined end to end = 4-long chassis, no square floor tiles on it",
+    "body": "4 long x 1 wide, lower z0.5-1.5, upper z1.5-2.5"
+  }
+}

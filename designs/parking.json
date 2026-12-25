@@ -1,0 +1,740 @@
+{
+  "name": "parking",
+  "unit": "tile edge = 1",
+  "axes": "x right, y back (front=-y), z up",
+  "pieces": [
+    {
+      "id": "p01",
+      "type": "square",
+      "color": "#fde68a",
+      "position": [
+        -1.5,
+        0,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p02",
+      "type": "square",
+      "color": "#fde68a",
+      "position": [
+        -0.5,
+        0,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p03",
+      "type": "square",
+      "color": "#fde68a",
+      "position": [
+        0.5,
+        0,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p04",
+      "type": "square",
+      "color": "#fde68a",
+      "position": [
+        1.5,
+        0,
+        0
+      ],
+      "step": 1,
+      "name": "ground deck",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p05",
+      "type": "square",
+      "color": "#2563eb",
+      "position": [
+        -1.75,
+        0,
+        0.433013
+      ],
+      "step": 2,
+      "name": "L1 tent left",
+      "quaternion": [
+        0.0,
+        -0.5,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p06",
+      "type": "square",
+      "color": "#38bdf8",
+      "position": [
+        -1.25,
+        0,
+        0.433013
+      ],
+      "step": 2,
+      "name": "L1 tent right",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0
+      ]
+    },
+    {
+      "id": "p07",
+      "type": "square",
+      "color": "#2563eb",
+      "position": [
+        -0.75,
+        0,
+        0.433013
+      ],
+      "step": 2,
+      "name": "L1 tent left",
+      "quaternion": [
+        0.0,
+        -0.5,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p08",
+      "type": "square",
+      "color": "#38bdf8",
+      "position": [
+        -0.25,
+        0,
+        0.433013
+      ],
+      "step": 2,
+      "name": "L1 tent right",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0
+      ]
+    },
+    {
+      "id": "p09",
+      "type": "square",
+      "color": "#2563eb",
+      "position": [
+        0.25,
+        0,
+        0.433013
+      ],
+      "step": 2,
+      "name": "L1 tent left",
+      "quaternion": [
+        0.0,
+        -0.5,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "square",
+      "color": "#38bdf8",
+      "position": [
+        0.75,
+        0,
+        0.433013
+      ],
+      "step": 2,
+      "name": "L1 tent right",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "square",
+      "color": "#2563eb",
+      "position": [
+        1.25,
+        0,
+        0.433013
+      ],
+      "step": 2,
+      "name": "L1 tent left",
+      "quaternion": [
+        0.0,
+        -0.5,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p12",
+      "type": "square",
+      "color": "#38bdf8",
+      "position": [
+        1.75,
+        0,
+        0.433013
+      ],
+      "step": 2,
+      "name": "L1 tent right",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0
+      ]
+    },
+    {
+      "id": "p13",
+      "type": "square",
+      "color": "#fde68a",
+      "position": [
+        -1.0,
+        0,
+        0.866025
+      ],
+      "step": 3,
+      "name": "floor above L1",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p14",
+      "type": "square",
+      "color": "#fde68a",
+      "position": [
+        0.0,
+        0,
+        0.866025
+      ],
+      "step": 3,
+      "name": "floor above L1",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p15",
+      "type": "square",
+      "color": "#fde68a",
+      "position": [
+        1.0,
+        0,
+        0.866025
+      ],
+      "step": 3,
+      "name": "floor above L1",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p16",
+      "type": "square",
+      "color": "#16a34a",
+      "position": [
+        -1.25,
+        0,
+        1.299038
+      ],
+      "step": 4,
+      "name": "L2 tent left",
+      "quaternion": [
+        0.0,
+        -0.5,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p17",
+      "type": "square",
+      "color": "#4ade80",
+      "position": [
+        -0.75,
+        0,
+        1.299038
+      ],
+      "step": 4,
+      "name": "L2 tent right",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0
+      ]
+    },
+    {
+      "id": "p18",
+      "type": "square",
+      "color": "#16a34a",
+      "position": [
+        -0.25,
+        0,
+        1.299038
+      ],
+      "step": 4,
+      "name": "L2 tent left",
+      "quaternion": [
+        0.0,
+        -0.5,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p19",
+      "type": "square",
+      "color": "#4ade80",
+      "position": [
+        0.25,
+        0,
+        1.299038
+      ],
+      "step": 4,
+      "name": "L2 tent right",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0
+      ]
+    },
+    {
+      "id": "p20",
+      "type": "square",
+      "color": "#16a34a",
+      "position": [
+        0.75,
+        0,
+        1.299038
+      ],
+      "step": 4,
+      "name": "L2 tent left",
+      "quaternion": [
+        0.0,
+        -0.5,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p21",
+      "type": "square",
+      "color": "#4ade80",
+      "position": [
+        1.25,
+        0,
+        1.299038
+      ],
+      "step": 4,
+      "name": "L2 tent right",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0
+      ]
+    },
+    {
+      "id": "p22",
+      "type": "square",
+      "color": "#fde68a",
+      "position": [
+        -0.5,
+        0,
+        1.732051
+      ],
+      "step": 5,
+      "name": "floor above L2",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p23",
+      "type": "square",
+      "color": "#fde68a",
+      "position": [
+        0.5,
+        0,
+        1.732051
+      ],
+      "step": 5,
+      "name": "floor above L2",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p24",
+      "type": "square",
+      "color": "#f97316",
+      "position": [
+        -0.75,
+        0,
+        2.165064
+      ],
+      "step": 6,
+      "name": "L3 tent left",
+      "quaternion": [
+        0.0,
+        -0.5,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p25",
+      "type": "square",
+      "color": "#fbbf24",
+      "position": [
+        -0.25,
+        0,
+        2.165064
+      ],
+      "step": 6,
+      "name": "L3 tent right",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0
+      ]
+    },
+    {
+      "id": "p26",
+      "type": "square",
+      "color": "#f97316",
+      "position": [
+        0.25,
+        0,
+        2.165064
+      ],
+      "step": 6,
+      "name": "L3 tent left",
+      "quaternion": [
+        0.0,
+        -0.5,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p27",
+      "type": "square",
+      "color": "#fbbf24",
+      "position": [
+        0.75,
+        0,
+        2.165064
+      ],
+      "step": 6,
+      "name": "L3 tent right",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0
+      ]
+    },
+    {
+      "id": "p28",
+      "type": "square",
+      "color": "#fde68a",
+      "position": [
+        0.0,
+        0,
+        2.598076
+      ],
+      "step": 7,
+      "name": "floor above L3",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p29",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        -0.25,
+        0,
+        3.031089
+      ],
+      "step": 7,
+      "name": "L4 tent left",
+      "quaternion": [
+        0.0,
+        -0.5,
+        0.0,
+        0.866025
+      ]
+    },
+    {
+      "id": "p30",
+      "type": "square",
+      "color": "#fb7185",
+      "position": [
+        0.25,
+        0,
+        3.031089
+      ],
+      "step": 7,
+      "name": "L4 tent right",
+      "quaternion": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0
+      ]
+    }
+  ],
+  "cars": [
+    {
+      "bay_layer": 1,
+      "position": [
+        -1.5,
+        0,
+        0.0
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#e63329"
+    },
+    {
+      "bay_layer": 1,
+      "position": [
+        -0.5,
+        0,
+        0.0
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#f97316"
+    },
+    {
+      "bay_layer": 1,
+      "position": [
+        0.5,
+        0,
+        0.0
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#facc15"
+    },
+    {
+      "bay_layer": 1,
+      "position": [
+        1.5,
+        0,
+        0.0
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#22c55e"
+    },
+    {
+      "bay_layer": 2,
+      "position": [
+        -1.0,
+        0,
+        0.8660254037844386
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#38bdf8"
+    },
+    {
+      "bay_layer": 2,
+      "position": [
+        0.0,
+        0,
+        0.8660254037844386
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#2563eb"
+    },
+    {
+      "bay_layer": 2,
+      "position": [
+        1.0,
+        0,
+        0.8660254037844386
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#a855f7"
+    },
+    {
+      "bay_layer": 3,
+      "position": [
+        -0.5,
+        0,
+        1.7320508075688772
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#ec4899"
+    },
+    {
+      "bay_layer": 3,
+      "position": [
+        0.5,
+        0,
+        1.7320508075688772
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#14b8a6"
+    },
+    {
+      "bay_layer": 4,
+      "position": [
+        0.0,
+        0,
+        2.598076211353316
+      ],
+      "size": [
+        0.55,
+        0.8,
+        0.32
+      ],
+      "cabin_size": [
+        0.48,
+        0.42,
+        0.24
+      ],
+      "facing": "-y (front)",
+      "color": "#f43f5e"
+    }
+  ],
+  "cars_note": "10 toy cars, box+cabin, not tiles, no structural load; slide into bays from the front at the end"
+}

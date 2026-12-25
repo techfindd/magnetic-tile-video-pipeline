@@ -1,0 +1,1017 @@
+{
+  "name": "snowman-v3",
+  "unit": "tile edge = 1",
+  "axes": "x right, y back (front=-y), z up",
+  "pieces": [
+    {
+      "id": "p01",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -1.5,
+        -1,
+        0.5
+      ],
+      "step": 1,
+      "name": "body front",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p02",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -1.5,
+        1,
+        0.5
+      ],
+      "step": 1,
+      "name": "body back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p03",
+      "type": "square",
+      "color": "#46587e",
+      "position": [
+        -0.5,
+        -1,
+        0.5
+      ],
+      "step": 1,
+      "name": "body front button",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p04",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -0.5,
+        1,
+        0.5
+      ],
+      "step": 1,
+      "name": "body back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p05",
+      "type": "square",
+      "color": "#46587e",
+      "position": [
+        0.5,
+        -1,
+        0.5
+      ],
+      "step": 1,
+      "name": "body front button",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p06",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        0.5,
+        1,
+        0.5
+      ],
+      "step": 1,
+      "name": "body back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p07",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        1.5,
+        -1,
+        0.5
+      ],
+      "step": 1,
+      "name": "body front",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p08",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        1.5,
+        1,
+        0.5
+      ],
+      "step": 1,
+      "name": "body back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p09",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -2,
+        -0.5,
+        0.5
+      ],
+      "step": 1,
+      "name": "body left",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        2,
+        -0.5,
+        0.5
+      ],
+      "step": 1,
+      "name": "body right",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -2,
+        0.5,
+        0.5
+      ],
+      "step": 1,
+      "name": "body left",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p12",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        2,
+        0.5,
+        0.5
+      ],
+      "step": 1,
+      "name": "body right",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p13",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -1.5,
+        -1,
+        1.5
+      ],
+      "step": 2,
+      "name": "body front",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p14",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -1.5,
+        1,
+        1.5
+      ],
+      "step": 2,
+      "name": "body back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p15",
+      "type": "square",
+      "color": "#46587e",
+      "position": [
+        -0.5,
+        -1,
+        1.5
+      ],
+      "step": 2,
+      "name": "body front button",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p16",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -0.5,
+        1,
+        1.5
+      ],
+      "step": 2,
+      "name": "body back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p17",
+      "type": "square",
+      "color": "#46587e",
+      "position": [
+        0.5,
+        -1,
+        1.5
+      ],
+      "step": 2,
+      "name": "body front button",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p18",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        0.5,
+        1,
+        1.5
+      ],
+      "step": 2,
+      "name": "body back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p19",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        1.5,
+        -1,
+        1.5
+      ],
+      "step": 2,
+      "name": "body front",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p20",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        1.5,
+        1,
+        1.5
+      ],
+      "step": 2,
+      "name": "body back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p21",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -2,
+        -0.5,
+        1.5
+      ],
+      "step": 2,
+      "name": "body left",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p22",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        2,
+        -0.5,
+        1.5
+      ],
+      "step": 2,
+      "name": "body right",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p23",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -2,
+        0.5,
+        1.5
+      ],
+      "step": 2,
+      "name": "body left",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p24",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        2,
+        0.5,
+        1.5
+      ],
+      "step": 2,
+      "name": "body right",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p25",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -0.5,
+        -0.5,
+        2
+      ],
+      "step": 3,
+      "name": "body lid",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p26",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -0.5,
+        0.5,
+        2
+      ],
+      "step": 3,
+      "name": "body lid",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p27",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        0.5,
+        -0.5,
+        2
+      ],
+      "step": 3,
+      "name": "body lid",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p28",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        0.5,
+        0.5,
+        2
+      ],
+      "step": 3,
+      "name": "body lid",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p29",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        -0.5,
+        -1,
+        2.5
+      ],
+      "step": 3,
+      "name": "scarf front",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p30",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        -0.5,
+        1,
+        2.5
+      ],
+      "step": 3,
+      "name": "scarf back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p31",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        0.5,
+        -1,
+        2.5
+      ],
+      "step": 3,
+      "name": "scarf front",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p32",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        0.5,
+        1,
+        2.5
+      ],
+      "step": 3,
+      "name": "scarf back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p33",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        -1,
+        -0.5,
+        2.5
+      ],
+      "step": 3,
+      "name": "scarf left",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p34",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        1,
+        -0.5,
+        2.5
+      ],
+      "step": 3,
+      "name": "scarf right",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p35",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        -1,
+        0.5,
+        2.5
+      ],
+      "step": 3,
+      "name": "scarf left",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p36",
+      "type": "square",
+      "color": "#e63329",
+      "position": [
+        1,
+        0.5,
+        2.5
+      ],
+      "step": 3,
+      "name": "scarf right",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p37",
+      "type": "right_isosceles",
+      "color": "#46587e",
+      "position": [
+        -1,
+        -1,
+        4
+      ],
+      "step": 4,
+      "name": "eye left",
+      "quaternion": [
+        -0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ]
+    },
+    {
+      "id": "p38",
+      "type": "right_isosceles",
+      "color": "#f4f9ff",
+      "position": [
+        0,
+        -1,
+        3
+      ],
+      "step": 4,
+      "name": "face left",
+      "quaternion": [
+        0.0,
+        0.707107,
+        0.707107,
+        0.0
+      ]
+    },
+    {
+      "id": "p39",
+      "type": "right_isosceles",
+      "color": "#46587e",
+      "position": [
+        1,
+        -1,
+        4
+      ],
+      "step": 4,
+      "name": "eye right",
+      "quaternion": [
+        -0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "p40",
+      "type": "right_isosceles",
+      "color": "#f4f9ff",
+      "position": [
+        0,
+        -1,
+        3
+      ],
+      "step": 4,
+      "name": "face right",
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        -0.5
+      ]
+    },
+    {
+      "id": "p41",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -0.5,
+        1,
+        3.5
+      ],
+      "step": 4,
+      "name": "head back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p42",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        0.5,
+        1,
+        3.5
+      ],
+      "step": 4,
+      "name": "head back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p43",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -1,
+        -0.5,
+        3.5
+      ],
+      "step": 4,
+      "name": "head left",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p44",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        1,
+        -0.5,
+        3.5
+      ],
+      "step": 4,
+      "name": "head right",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p45",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -1,
+        0.5,
+        3.5
+      ],
+      "step": 4,
+      "name": "head left",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p46",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        1,
+        0.5,
+        3.5
+      ],
+      "step": 4,
+      "name": "head right",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p47",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        -0.5,
+        -0.5,
+        4
+      ],
+      "step": 4,
+      "name": "head lid",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p48",
+      "type": "square",
+      "color": "#bfe3f7",
+      "position": [
+        0.5,
+        -0.5,
+        4
+      ],
+      "step": 4,
+      "name": "head lid",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p49",
+      "type": "equilateral",
+      "color": "#f97316",
+      "position": [
+        0.0,
+        -1.288675,
+        3.5
+      ],
+      "step": 5,
+      "name": "nose",
+      "quaternion": [
+        -0.707107,
+        0.0,
+        0.707107,
+        0.0
+      ]
+    },
+    {
+      "id": "p50",
+      "type": "equilateral",
+      "color": "#7c4a21",
+      "position": [
+        -2.204124,
+        -1.204124,
+        1.5
+      ],
+      "step": 5,
+      "name": "arm left",
+      "quaternion": [
+        0.653281,
+        -0.270598,
+        0.653281,
+        0.270598
+      ]
+    },
+    {
+      "id": "p51",
+      "type": "equilateral",
+      "color": "#7c4a21",
+      "position": [
+        2.204124,
+        -1.204124,
+        1.5
+      ],
+      "step": 5,
+      "name": "arm right",
+      "quaternion": [
+        -0.653281,
+        -0.270598,
+        0.653281,
+        -0.270598
+      ]
+    },
+    {
+      "id": "p52",
+      "type": "square",
+      "color": "#1e2a4a",
+      "position": [
+        -0.5,
+        -1,
+        4.5
+      ],
+      "step": 6,
+      "name": "hat front",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p53",
+      "type": "square",
+      "color": "#1e2a4a",
+      "position": [
+        -0.5,
+        0,
+        4.5
+      ],
+      "step": 6,
+      "name": "hat back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p54",
+      "type": "square",
+      "color": "#1e2a4a",
+      "position": [
+        0.5,
+        -1,
+        4.5
+      ],
+      "step": 6,
+      "name": "hat front",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p55",
+      "type": "square",
+      "color": "#1e2a4a",
+      "position": [
+        0.5,
+        0,
+        4.5
+      ],
+      "step": 6,
+      "name": "hat back",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p56",
+      "type": "square",
+      "color": "#1e2a4a",
+      "position": [
+        -1,
+        -0.5,
+        4.5
+      ],
+      "step": 6,
+      "name": "hat left",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p57",
+      "type": "square",
+      "color": "#1e2a4a",
+      "position": [
+        1,
+        -0.5,
+        4.5
+      ],
+      "step": 6,
+      "name": "hat right",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "p58",
+      "type": "square",
+      "color": "#1e2a4a",
+      "position": [
+        -0.5,
+        -0.5,
+        5
+      ],
+      "step": 7,
+      "name": "hat lid",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "p59",
+      "type": "square",
+      "color": "#1e2a4a",
+      "position": [
+        0.5,
+        -0.5,
+        5
+      ],
+      "step": 7,
+      "name": "hat lid",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
